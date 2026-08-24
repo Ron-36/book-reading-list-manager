@@ -195,5 +195,5 @@ The book grid uses responsive Tailwind breakpoints and the forms/modal adapt to 
 - [ ] Test mobile layout
 - [ ] Run `npm run build`
 - [ ] Create public GitHub repository
-- [ ] Add screenshots to README
-- [ ] Deploy to Vercel if desired
+- [ ] Add README
+- [ ] Deploy to Vercel
